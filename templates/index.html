@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MTIS Navigator</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- Header -->
+    <header>
+        <div class="logo">MTIS</div>
+        <h2>MTIS Navigator</h2>
+        <span class="menu">☰</span>
+    </header>
+
+
+    <!-- Home Screen -->
+    <section id="homeScreen" class="screen">
+
+        <h3>مساعدك الذكي 🎓</h3>
+
+        <div class="robot">
+            🤖
+        </div>
+
+        <h2>مرحباً 👋</h2>
+
+        <p class="welcome">
+            أنا مساعدك الذكي في كلية تكنولوجيا الإدارة ونظم المعلومات.
+            <br>
+            كيف يمكنني مساعدتك اليوم؟
+        </p>
+
+        <div class="options">
+
+            <button onclick="sendSuggestion('عايزة أعرف معلومات عن الكلية')">
+                ✨ معلومات عن الكلية
+            </button>
+
+            <button onclick="sendSuggestion('عايزة أعرف أماكن القاعات والمعامل')">
+                📍 أماكن القاعات والمعامل
+            </button>
+
+            <button onclick="sendSuggestion('عايزة أعرف جدول المحاضرات')">
+                📅 جداول المحاضرات
+            </button>
+
+            <button onclick="sendSuggestion('عايزة أعرف المواد والدكاترة')">
+                🎓 المواد والدكاترة
+            </button>
+
+            <button onclick="sendSuggestion('عايزة أعرف نظام الساعات المعتمدة')">
+                📚 نظام الساعات المعتمدة
+            </button>
+
+        </div>
+
+        <button class="more" onclick="openChat()">
+            المزيد من الأسئلة
+        </button>
+
+    </section>
+
+
+    <!-- Chat Screen -->
+    <section id="chatScreen" class="screen hidden">
+
+        <div class="chat-title">
+            <button onclick="goHome()">❯</button>
+            <h3>محادثة مع المساعد الذكي</h3>
+        </div>
+
+        <div id="messages" class="messages">
+
+            <div class="bot-message">
+                أهلاً بيكي! 👋
+                <br>
+                أنا مساعدك الذكي، اسأليني عن أي حاجة تخص الكلية.
+            </div>
+
+        </div>
+
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="userInput"
+                placeholder="اكتبي سؤالك هنا..."
+                onkeydown="if(event.key==='Enter') sendMessage()"
+            >
+
+            <button onclick="sendMessage()">➤</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+
+        <button onclick="goHome()">⌂</button>
+        <button onclick="openChat()">🤖</button>
+        <button>🎓</button>
+        <button>📅</button>
+        <button>👤</button>
+
+    </nav>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

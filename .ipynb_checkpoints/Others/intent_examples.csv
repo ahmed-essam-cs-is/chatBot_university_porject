@@ -1,0 +1,118 @@
+text,intent
+السلام عليكم,greeting
+اهلا,greeting
+ازيك,greeting
+صباح الخير,greeting
+مساء الخير,greeting
+هاي,greeting
+hello,greeting
+مرحبا,greeting
+شكرا,greeting
+متشكر,greeting
+تسلم,greeting
+thanks,greeting
+بتعرف تعمل ايه,greeting
+تقدر تساعدني في ايه,greeting
+انت مين,greeting
+ازاي استخدمك,greeting
+help,greeting
+انا xstudent,student_info
+اسمي xstudent,student_info
+انا اسمي xstudent,student_info
+xstudent في انهي شعبه,student_info
+xstudent سنه كام,student_info
+xstudent مجموعته كام,student_info
+بيانات الطالب xstudent,student_info
+انا في مجموعه كام,student_info
+انا في انهي فرقه,student_info
+مجموعتي كام,student_info
+الطالبه xstudent في انهي مجموعه,student_info
+جدولي xday,student_schedule
+ايه جدولي,student_schedule
+عندي ايه xday,student_schedule
+عندي محاضرات ايه xday,student_schedule
+محاضراتي xday,student_schedule
+جدول الطالب xstudent,student_schedule
+جدول xstudent,student_schedule
+محاضرات xstudent xday,student_schedule
+انا xstudent عايز جدولي,student_schedule
+انا xstudent عندي ايه xday,student_schedule
+الطالب xstudent عنده ايه xday,student_schedule
+سكاشني امتي,student_schedule
+ايه المحاضرات اللي عليا xday,student_schedule
+المحاضره الجايه بتاعتي فين,student_schedule
+المحاضره الجايه فين,student_schedule
+عندي محاضره xtime,student_schedule
+جدول المحاضرات بتاعي,student_schedule
+مواعيد محاضراتي,student_schedule
+هو انا عندي ايه xday,student_schedule
+عندي ايه xtime,student_schedule
+مين بيدي xcourse,course_doctor
+مين بيدرس xcourse,course_doctor
+الدكتور بتاع xcourse,course_doctor
+مين دكتور xcourse,course_doctor
+xcourse مع مين,course_doctor
+دكتور xcourse اسمه ايه,course_doctor
+مين الدكتوره اللي بتدي xcourse,course_doctor
+xcourse بيدرسها مين,course_doctor
+مين بيشرح xcourse,course_doctor
+مين الدكتور,course_doctor
+امتي xcourse,course_time
+xcourse امتي,course_time
+ميعاد xcourse,course_time
+xcourse الساعه كام,course_time
+محاضره xcourse امتي,course_time
+xcourse يوم ايه,course_time
+xcourse بتبدا امتي,course_time
+معاد xcourse,course_time
+سكشن xcourse امتي,course_time
+xcourse xgroup امتي,course_time
+فين xcourse,course_place
+xcourse فين,course_place
+محاضره xcourse فين,course_place
+xcourse في انهي مدرج,course_place
+xcourse في انهي قاعه,course_place
+مكان xcourse,course_place
+سكشن xcourse فين,course_place
+xcourse في انهي معمل,course_place
+اروح فين علشان xcourse,course_place
+xcourse بتتشرح فين,course_place
+يعني ايه xcourse,course_desc
+xcourse بتتكلم عن ايه,course_desc
+ماده xcourse عن ايه,course_desc
+ايه هي xcourse,course_desc
+بندرس ايه في xcourse,course_desc
+نبذه عن xcourse,course_desc
+xdoctor بيدرس ايه,doctor_courses
+xdoctor بتدرس ايه,doctor_courses
+مواد xdoctor,doctor_courses
+xdoctor بيدي انهي مواد,doctor_courses
+المواد اللي مع xdoctor,doctor_courses
+جدول xdoctor,doctor_courses
+xdoctor عنده محاضرات امتي,doctor_courses
+xdoctor عندها ايه xday,doctor_courses
+مواعيد xdoctor,doctor_courses
+xdoctor فين xtime,doctor_courses
+فين xplace,place_info
+xplace فين,place_info
+xplace في انهي دور,place_info
+اروح xplace ازاي,place_info
+مكان xplace,place_info
+xplace بتفتح امتي,place_info
+xplace بتقفل امتي,place_info
+مواعيد xplace,place_info
+xplace شغاله لحد امتي,place_info
+xfloor فيه ايه,floor_info
+ايه اللي في xfloor,floor_info
+ايه الموجود في xfloor,floor_info
+سكاشن xfloor,floor_info
+القاعات اللي في xfloor,floor_info
+فيه قاعه فاضيه xday xtime,free_rooms
+القاعات الفاضيه xday,free_rooms
+فين قاعه فاضيه xtime,free_rooms
+عايز سكشن فاضي xday xtime,free_rooms
+انهي مدرج فاضي xday,free_rooms
+قاعات فاضيه xtime,free_rooms
+فيه معمل فاضي xday xtime,free_rooms
+xplace فاضيه xday xtime,free_rooms
+قاعه متاحه xtime,free_rooms
